@@ -49,7 +49,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 - [Smart Contract on BscScan](https://bscscan.com/address/0x9Cac9837155A851e3d08639a40aE5bF18d968cd3)
 - [CoinMarketCap Page](https://coinmarketcap.com/currencies/tala/)
-
+- [Dex Swap Page](https://tokentala.com/)
 ---
 
 ## 🧠 Developer Notes
